@@ -3,178 +3,208 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Umar Bello Tafida | Technology Consultant & Researcher</title>
+    <title>Umar Bello Tafida | Management Consultant & Researcher</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <style>
-        body { font-family: 'Segoe UI', system-ui, sans-serif; scroll-behavior: smooth; }
-        .hero-bg { background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); }
-        .section-title { position: relative; }
-        .section-title:after {
-            content: '';
-            position: absolute;
-            width: 60px;
-            height: 4px;
-            background: #2563eb;
-            bottom: -8px;
-            left: 0;
-        }
-        @media (max-width: 768px) {
-            h1 { font-size: 2.25rem; }
-            .hero-bg { padding-top: 5rem; padding-bottom: 5rem; }
+        html { scroll-behavior: smooth; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+        .section-title {
+            border-bottom: 2px solid #111;
+            padding-bottom: 6px;
+            display: inline-block;
         }
     </style>
 </head>
-<body class="bg-gray-50 dark:bg-gray-900 text-gray-800 dark:text-gray-200">
+<body class="bg-white text-gray-900 leading-relaxed">
 
-    <!-- Navigation -->
-    <nav class="bg-white dark:bg-gray-800 shadow-md sticky top-0 z-50">
-        <div class="max-w-6xl mx-auto px-5 py-4">
-            <div class="flex justify-between items-center">
-                <div class="flex items-center gap-3">
-                    <img src="https://pbs.twimg.com/profile_images/2063380932589953025/O4isgnXh.jpg" 
-                         class="w-9 h-9 rounded-full border-2 border-blue-600" alt="Profile">
-                    <span class="font-bold text-lg">Umar Bello Tafida</span>
-                </div>
-                <div class="flex items-center gap-3">
-                    <button onclick="downloadCV()" class="bg-blue-600 hover:bg-blue-700 text-white px-5 py-2 rounded-lg text-sm flex items-center gap-2">
-                        <i class="fas fa-download"></i> CV
-                    </button>
-                    <button onclick="toggleDarkMode()" class="p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700">
-                        <i id="dark-icon" class="fas fa-moon text-xl"></i>
-                    </button>
-                </div>
-            </div>
-
-            <!-- Menu -->
-            <div class="flex flex-wrap gap-x-6 gap-y-2 text-sm font-medium mt-4">
-                <a href="#about" class="nav-link hover:text-blue-600">About</a>
-                <a href="#research" class="nav-link hover:text-blue-600">Research</a>
-                <a href="#projects" class="nav-link hover:text-blue-600">Projects</a>
-                <a href="#experience" class="nav-link hover:text-blue-600">Experience</a>
-                <a href="#education" class="nav-link hover:text-blue-600">Education</a>
-                <a href="#leadership" class="nav-link hover:text-blue-600">Leadership</a>
-                <a href="#news" class="nav-link hover:text-blue-600">News</a>
-                <a href="#contact" class="nav-link hover:text-blue-600">Contact</a>
+    <!-- Simple Top Bar -->
+    <header class="border-b border-gray-200">
+        <div class="max-w-4xl mx-auto px-6 py-5 flex justify-between items-center">
+            <div class="font-semibold text-lg tracking-tight">Umar Bello Tafida</div>
+            <div class="flex items-center gap-5 text-sm">
+                <a href="https://drive.google.com/file/d/1lii0SpCGtQUOEluaCsYf50mMYrNDNnmi/view?usp=drivesdk" 
+                   target="_blank" class="hover:underline">CV</a>
+                <a href="#research" class="hover:underline">Research</a>
+                <a href="#contact" class="hover:underline">Contact</a>
             </div>
         </div>
-    </nav>
-
-    <!-- Hero -->
-    <header class="hero-bg text-white py-20 md:py-28 text-center">
-        <img src="https://pbs.twimg.com/profile_images/2063380932589953025/O4isgnXh.jpg" 
-             class="w-40 h-40 mx-auto rounded-2xl border-4 border-white shadow-2xl mb-6" alt="Umar Bello Tafida">
-        <h1 class="text-4xl md:text-5xl font-bold mb-3">Umar Bello Tafida</h1>
-        <h2 class="text-xl md:text-2xl text-blue-300">Aspiring Technology Consultant | AI & Cloud Researcher</h2>
-        <p class="mt-4">Sokoto State, Nigeria</p>
     </header>
 
-    <div class="max-w-6xl mx-auto px-5 py-12">
+    <!-- Hero -->
+    <section class="max-w-4xl mx-auto px-6 pt-16 pb-12">
+        <div class="flex flex-col md:flex-row items-start gap-10">
+            <img src="https://pbs.twimg.com/profile_images/2063380932589953025/O4isgnXh.jpg" 
+                 alt="Umar Bello Tafida" 
+                 class="w-40 h-40 rounded-lg object-cover shadow-sm border border-gray-200">
+            
+            <div>
+                <h1 class="text-3xl md:text-4xl font-bold tracking-tight mb-2">Umar Bello Tafida</h1>
+                <p class="text-xl text-gray-700 mb-4">Management Consultant & Researcher</p>
+                <p class="text-gray-600 mb-6">Sokoto, Nigeria</p>
+                
+                <div class="flex flex-wrap gap-5 text-sm">
+                    <a href="https://x.com/umarbellotafida" target="_blank" class="hover:underline flex items-center gap-1.5">
+                        <i class="fab fa-x-twitter"></i> @umarbellotafida
+                    </a>
+                    <a href="https://linkedin.com/in/umarbellotafida" target="_blank" class="hover:underline flex items-center gap-1.5">
+                        <i class="fab fa-linkedin"></i> LinkedIn
+                    </a>
+                    <a href="https://github.com/umarbellotafida" target="_blank" class="hover:underline flex items-center gap-1.5">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+                    <a href="https://facebook.com/umarbellotafida" target="_blank" class="hover:underline flex items-center gap-1.5">
+                        <i class="fab fa-facebook"></i> Facebook
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="max-w-4xl mx-auto px-6 pb-20">
 
         <!-- About -->
-        <section id="about" class="mb-20">
-            <h2 class="section-title text-3xl font-bold mb-8">About Me</h2>
-            <p class="text-lg leading-relaxed">
-                Technology entrepreneur and aspiring computing consultant with strong interest in Artificial Intelligence, 
-                Cloud Computing, Cybersecurity, and Digital Transformation. Passionate about using technology to drive 
-                sustainable development and financial inclusion across Africa.
-            </p>
+        <section class="mb-16">
+            <h2 class="section-title text-xl font-bold mb-6">About</h2>
+            <div class="prose max-w-none text-gray-800 space-y-4">
+                <p>
+                    Computer Science professional with over seven years of practical experience in information technology, cybersecurity, enterprise networking, and digital systems. Experienced in organizational risk management, technology operations, stakeholder engagement, business process improvement, and strategic planning.
+                </p>
+                <p>
+                    Demonstrated ability to lead multidisciplinary initiatives, manage projects, strengthen organizational performance, and support evidence-based decision-making. Focused on management consulting, digital transformation, and organizational development.
+                </p>
+            </div>
         </section>
 
-        <!-- Research & Innovation -->
-        <section id="research" class="mb-20">
-            <h2 class="section-title text-3xl font-bold mb-8">Research & Innovation Interests</h2>
-            <div class="grid md:grid-cols-2 gap-6">
-                <div class="bg-white dark:bg-gray-800 p-6 rounded-2xl">
-                    <h3 class="font-semibold">SalamX AI Assistant</h3>
-                    <p class="text-gray-600 dark:text-gray-400 mt-2">AI-powered tools for rural communities and small businesses.</p>
+        <!-- Research -->
+        <section id="research" class="mb-16">
+            <h2 class="section-title text-xl font-bold mb-6">Research</h2>
+            <p class="text-gray-600 mb-8 text-sm">Current research and ongoing work. New papers are added regularly.</p>
+
+            <div class="space-y-10">
+
+                <!-- Paper 1 -->
+                <article>
+                    <h3 class="text-lg font-semibold mb-1 leading-snug">
+                        AI-Driven Digital Transformation of Cross-Border E-Commerce Systems in Emerging Markets: A Research and Innovation Management Framework
+                    </h3>
+                    <p class="text-sm text-gray-500 mb-3">January 2024 – June 2025</p>
+                    <p class="text-gray-700 mb-4">
+                        Developed an AI-driven framework for digital transformation of cross-border e-commerce systems in emerging markets, with emphasis on innovation management and scalable implementation.
+                    </p>
+                    <a href="https://drive.google.com/file/d/1lNdAUHrIlxa9ahjyPus7w15yRS33ipvR/view?usp=drivesdk" 
+                       target="_blank" 
+                       class="text-sm font-medium underline underline-offset-2 hover:text-gray-600">
+                        View PDF →
+                    </a>
+                </article>
+
+                <!-- Paper 2 -->
+                <article>
+                    <h3 class="text-lg font-semibold mb-1 leading-snug">
+                        Preparing for the Age of Artificial General Intelligence and Artificial Superintelligence
+                    </h3>
+                    <p class="text-sm text-gray-500 mb-3">April 2025 – May 2026</p>
+                    <p class="text-gray-700 mb-4">
+                        Developed a strategic framework for AI governance and institutional readiness in the age of Artificial General Intelligence (AGI) and Artificial Superintelligence (ASI).
+                    </p>
+                    <a href="https://drive.google.com/file/d/1L7roPjEl5VNh8BcAvzn2HgXfzbN2ofCM/view?usp=drivesdk" 
+                       target="_blank" 
+                       class="text-sm font-medium underline underline-offset-2 hover:text-gray-600">
+                        View PDF →
+                    </a>
+                </article>
+
+            </div>
+
+            <!-- Easy template for future papers -->
+            <!--
+            <article class="mt-10">
+                <h3 class="text-lg font-semibold mb-1 leading-snug">
+                    New Research Title
+                </h3>
+                <p class="text-sm text-gray-500 mb-3">Year – Year</p>
+                <p class="text-gray-700 mb-4">
+                    Short description of the research.
+                </p>
+                <a href="YOUR_GOOGLE_DRIVE_LINK" target="_blank" class="text-sm font-medium underline underline-offset-2">
+                    View PDF →
+                </a>
+            </article>
+            -->
+        </section>
+
+        <!-- Experience -->
+        <section class="mb-16">
+            <h2 class="section-title text-xl font-bold mb-6">Experience</h2>
+            <div class="space-y-6">
+                <div>
+                    <div class="flex flex-wrap justify-between gap-2">
+                        <h3 class="font-semibold">Founder & Chief Executive Officer — SalamX Limited</h3>
+                        <span class="text-sm text-gray-500">Sep 2025 – Present</span>
+                    </div>
+                    <p class="text-gray-700 text-sm mt-1">Lead business strategy, technology operations, and stakeholder engagement.</p>
                 </div>
-                <div class="bg-white dark:bg-gray-800 p-6 rounded-2xl">
-                    <h3 class="font-semibold">Digital Financial Inclusion</h3>
-                    <p class="text-gray-600 dark:text-gray-400 mt-2">Research on secure digital payment systems for underserved populations.</p>
+                <div>
+                    <div class="flex flex-wrap justify-between gap-2">
+                        <h3 class="font-semibold">Founder & Chief Executive Officer — Rabah Technician</h3>
+                        <span class="text-sm text-gray-500">Nov 2023 – Present</span>
+                    </div>
+                    <p class="text-gray-700 text-sm mt-1">Managed digital financial services, customer relations, and KYC operations.</p>
                 </div>
-                <div class="bg-white dark:bg-gray-800 p-6 rounded-2xl">
-                    <h3 class="font-semibold">Cloud Security Architecture</h3>
-                    <p class="text-gray-600 dark:text-gray-400 mt-2">Secure and scalable cloud infrastructure using Alibaba Cloud.</p>
-                </div>
-                <div class="bg-white dark:bg-gray-800 p-6 rounded-2xl">
-                    <h3 class="font-semibold">Technology Policy & Governance</h3>
-                    <p class="text-gray-600 dark:text-gray-400 mt-2">AI ethics, digital government transformation, and youth empowerment.</p>
+                <div>
+                    <div class="flex flex-wrap justify-between gap-2">
+                        <h3 class="font-semibold">Zenith Bank Agent — Zenith Bank Plc</h3>
+                        <span class="text-sm text-gray-500">Apr 2021 – Oct 2024</span>
+                    </div>
+                    <p class="text-gray-700 text-sm mt-1">Conducted KYC verification and supported customers with banking and digital financial services.</p>
                 </div>
             </div>
         </section>
 
-        <!-- Projects -->
-        <section id="projects" class="mb-20">
-            <h2 class="section-title text-3xl font-bold mb-8">Featured Projects</h2>
-            <div class="grid md:grid-cols-2 gap-6">
-                <div class="bg-white dark:bg-gray-800 p-6 rounded-2xl">
-                    <h3 class="font-semibold">SalamX AI Lite</h3>
-                    <p class="text-sm text-gray-600">Lightweight AI assistant for local enterprises.</p>
-                    <a href="https://github.com/umartafida" target="_blank" class="text-blue-600 text-sm mt-4 block">View on GitHub →</a>
+        <!-- Education -->
+        <section class="mb-16">
+            <h2 class="section-title text-xl font-bold mb-6">Education</h2>
+            <div class="space-y-4">
+                <div>
+                    <h3 class="font-semibold">Bachelor of Science in Computer Science</h3>
+                    <p class="text-sm text-gray-600">University of the People · Magna Cum Laude · 2023 – 2026</p>
                 </div>
-                <div class="bg-white dark:bg-gray-800 p-6 rounded-2xl">
-                    <h3 class="font-semibold">Rabah Digital Payment Platform</h3>
-                    <p class="text-sm text-gray-600">Financial inclusion solution for rural Northern Nigeria.</p>
-                    <a href="https://github.com/umartafida" target="_blank" class="text-blue-600 text-sm mt-4 block">View on GitHub →</a>
+                <div>
+                    <h3 class="font-semibold">National Diploma in Computer Science</h3>
+                    <p class="text-sm text-gray-600">Umaru Ali Shinkafi Polytechnic, Sokoto · Upper Credit · 2021 – 2024</p>
                 </div>
-            </div>
-        </section>
-
-        <!-- Experience, Education, Leadership, News (kept short & clean) -->
-        <!-- ... (Full version available if needed) ... -->
-
-        <!-- News -->
-        <section id="news" class="mb-20">
-            <h2 class="section-title text-3xl font-bold mb-8">Latest News & Updates</h2>
-            <div class="bg-white dark:bg-gray-800 rounded-2xl overflow-hidden">
-                <img src="https://pbs.twimg.com/media/HKKm5WLXMAA12k9.jpg" class="w-full h-64 object-cover" alt="News">
-                <div class="p-6">
-                    <p class="text-xs text-gray-500">June 2026</p>
-                    <h3 class="font-semibold text-lg">Political Realignment and Continued Public Service</h3>
-                    <p class="mt-3 text-gray-600">Formally joined Action Democratic Party (ADP) to continue advocating for technology-driven governance and youth empowerment.</p>
-                    <a href="https://x.com/umarbellotafida/status/2063395112034484508" target="_blank" class="text-blue-600 mt-4 inline-block">Read Full Post on X →</a>
+                <div>
+                    <h3 class="font-semibold">Cisco Certified Network Associate (CCNA)</h3>
+                    <p class="text-sm text-gray-600">Cisco Networking Academy · 2024 – 2025</p>
+                </div>
+                <div>
+                    <h3 class="font-semibold">Alibaba Cloud Associate (ACE) – Security</h3>
+                    <p class="text-sm text-gray-600">Alibaba Cloud · 2024 – 2025</p>
                 </div>
             </div>
         </section>
 
         <!-- Contact -->
-        <section id="contact" class="bg-white dark:bg-gray-800 p-10 rounded-3xl text-center">
-            <h2 class="text-3xl font-bold mb-6">Connect With Me</h2>
-            <div class="flex justify-center gap-8 text-4xl">
-                <a href="https://x.com/umarbellotafida" target="_blank"><i class="fab fa-x-twitter"></i></a>
-                <a href="https://facebook.com/UmarBelloTafida" target="_blank"><i class="fab fa-facebook"></i></a>
-                <a href="https://linkedin.com/in/UmarBelloTafida" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <section id="contact">
+            <h2 class="section-title text-xl font-bold mb-6">Contact</h2>
+            <p class="text-gray-700 mb-6">
+                Open to research collaboration, management consulting opportunities, and academic discussions.
+            </p>
+            <div class="flex flex-wrap gap-6 text-sm">
+                <a href="https://x.com/umarbellotafida" target="_blank" class="hover:underline">X / Twitter</a>
+                <a href="https://linkedin.com/in/umarbellotafida" target="_blank" class="hover:underline">LinkedIn</a>
+                <a href="https://github.com/umarbellotafida" target="_blank" class="hover:underline">GitHub</a>
+                <a href="https://facebook.com/umarbellotafida" target="_blank" class="hover:underline">Facebook</a>
+                <a href="https://drive.google.com/file/d/1lii0SpCGtQUOEluaCsYf50mMYrNDNnmi/view?usp=drivesdk" target="_blank" class="hover:underline">Download CV</a>
             </div>
-            <p class="mt-6">umartafidabello@gmail.com</p>
         </section>
-    </div>
 
-    <footer class="bg-gray-900 text-white py-8 text-center">
-        <p>© 2026 Umar Bello Tafida | Aspiring MSc/PhD Scholar in Computing & Technology Consulting</p>
+    </main>
+
+    <footer class="border-t border-gray-200 py-8 text-center text-sm text-gray-500">
+        <p>© 2026 Umar Bello Tafida</p>
     </footer>
 
-    <script>
-        function toggleDarkMode() {
-            document.documentElement.classList.toggle('dark');
-            const icon = document.getElementById('dark-icon');
-            icon.classList.toggle('fa-moon');
-            icon.classList.toggle('fa-sun');
-        }
-
-        function downloadCV() {
-            alert("📄 To download CV:\n1. Press Ctrl + P (or Cmd + P)\n2. Choose 'Save as PDF'");
-            setTimeout(() => window.print(), 600);
-        }
-
-        // Smooth scrolling for navigation
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function(e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) target.scrollIntoView({ behavior: 'smooth' });
-            });
-        });
-    </script>
 </body>
 </html>
